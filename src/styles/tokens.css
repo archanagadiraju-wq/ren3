@@ -1,0 +1,64 @@
+:root {
+  /* Surfaces — white */
+  --bg-base:        #F8F7F4;
+  --bg-surface:     #FFFFFF;
+  --bg-elevated:    #FFFFFF;
+
+  /* Primary — corporate violet (replaces teal everywhere) */
+  --primary:        #7C3AED;
+  --primary-hover:  #6D28D9;
+  --primary-light:  #EDE9FE;
+  --primary-glow:   rgba(124, 58, 237, 0.15);
+
+  /* Accent — corporate magenta (AI moments, agent badges) */
+  --accent:         #D946EF;
+  --accent-hover:   #C026D3;
+  --accent-light:   #FAE8FF;
+  --accent-glow:    rgba(217, 70, 239, 0.15);
+
+  /* Semantic */
+  --success:        #065F46;
+  --success-light:  #D1FAE5;
+  --warning-text:   #854F0B;
+  --warning-bg:     #FAEEDA;
+  --error:          #B91C1C;
+  --error-light:    #FEE2E2;
+
+  /* Text */
+  --text-primary:   #1A1A1A;
+  --text-secondary: #444441;
+  --text-muted:     #888780;
+  --text-inverse:   #FFFFFF;
+
+  /* Borders */
+  --border:         #D3D1C7;
+  --border-strong:  #888780;
+
+  /* Legacy aliases — all teal references now point to corporate violet */
+  --teal:           var(--primary);
+  --teal-light:     var(--primary-light);
+  --purple:         var(--accent);
+  --purple-light:   var(--accent-light);
+  --purple-dark:    #5B21B6;
+  --amber-text:     var(--warning-text);
+  --amber-bg:       var(--warning-bg);
+  --neutral-50:     var(--bg-base);
+  --neutral-200:    var(--border);
+  --neutral-400:    var(--text-muted);
+  --neutral-600:    var(--text-secondary);
+  --neutral-900:    var(--text-primary);
+  --white:          var(--bg-surface);
+
+  /* Radii */
+  --radius-card:    8px;
+  --radius-modal:   12px;
+  --radius-pill:    999px;
+
+  --border-card:    1px solid var(--border);
+  --border-focus:   1.5px solid var(--primary);
+
+  --transition:     150ms ease;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'Menlo', 'Monaco', monospace;
+}
